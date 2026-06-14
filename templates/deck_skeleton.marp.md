@@ -4,7 +4,7 @@ theme: analytics
 size: 16:9
 paginate: true
 html: true
-footer: "AI Analyst Lab | {{CLIENT}} | {{MONTH_YEAR}}"
+footer: "HR Analytics Demo | {{CLIENT}} | {{MONTH_YEAR}}"
 ---
 
 <!-- _class: title -->

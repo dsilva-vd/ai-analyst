@@ -1,0 +1,161 @@
+employee_id,department,location,manager_id,employment_type,tenure_band,age_band,job_title,annual_salary_cad,last_raise_date,months_since_last_raise,last_performance_rating,had_career_conversation_last_6mo,voluntary_turnover_risk_flag
+EMP-1001,Clinical Operations,Edmonton,MGR-101,Full-time,3-5 years,25-34,Clinic Coordinator,68000,2024-11-02,12.4,Meets Expectations,No,Low
+EMP-1002,Clinical Operations,Calgary,MGR-101,Full-time,6-10 years,55+,Optometrist,78000,2024-10-29,12.5,Meets Expectations,Yes,Low
+EMP-1003,Clinical Operations,Edmonton,MGR-103,Part-time,1-2 years,35-44,Senior Optometrist,65000,2023-12-18,22.9,Exceeds Expectations,Yes,Low
+EMP-1004,Clinical Operations,Edmonton,MGR-101,Full-time,<1 year,35-44,Clinic Coordinator,67000,2024-05-24,17.7,Meets Expectations,No,Medium
+EMP-1005,Clinical Operations,Edmonton,MGR-101,Full-time,<1 year,35-44,Clinic Coordinator,64000,2025-08-28,2.6,Exceeds Expectations,No,Low
+EMP-1006,Clinical Operations,Edmonton,MGR-101,Full-time,3-5 years,25-34,Optometrist,62000,2023-05-06,30.4,Meets Expectations,No,Low
+EMP-1007,Clinical Operations,Calgary,MGR-103,Part-time,3-5 years,Under 25,Optical Associate,68000,2023-01-24,33.7,Meets Expectations,Yes,High
+EMP-1008,Clinical Operations,Edmonton,MGR-103,Full-time,1-2 years,45-54,Senior Optometrist,62000,2025-08-26,2.7,Meets Expectations,No,Medium
+EMP-1009,Clinical Operations,Vancouver,MGR-101,Full-time,3-5 years,25-34,Clinic Coordinator,66000,2025-07-01,4.5,Needs Improvement,No,Low
+EMP-1010,Clinical Operations,Calgary,MGR-103,Full-time,10+ years,Under 25,Senior Optometrist,74000,2025-02-22,8.7,Meets Expectations,No,Low
+EMP-1011,Clinical Operations,Calgary,MGR-101,Full-time,<1 year,35-44,Optometrist,60000,2025-05-03,6.4,Meets Expectations,Yes,Medium
+EMP-1012,Clinical Operations,Calgary,MGR-101,Full-time,6-10 years,45-54,Optical Associate,76000,2023-06-07,29.3,Exceeds Expectations,Yes,Low
+EMP-1013,Clinical Operations,Edmonton,MGR-101,Part-time,3-5 years,Under 25,Optical Associate,68000,2025-06-03,5.4,Meets Expectations,No,Low
+EMP-1014,Clinical Operations,Edmonton,MGR-102,Part-time,3-5 years,25-34,Optical Associate,75000,2025-06-26,4.7,Meets Expectations,Yes,High
+EMP-1015,Clinical Operations,Edmonton,MGR-103,Full-time,3-5 years,35-44,Optical Associate,69000,2024-11-29,11.5,Needs Improvement,Yes,Low
+EMP-1016,Clinical Operations,Calgary,MGR-101,Part-time,10+ years,45-54,Optometrist,76000,2025-01-06,10.3,Exceeds Expectations,Yes,Low
+EMP-1017,Clinical Operations,Vancouver,MGR-102,Full-time,1-2 years,25-34,Clinic Coordinator,68000,2023-12-22,22.8,Meets Expectations,No,Low
+EMP-1018,Clinical Operations,Vancouver,MGR-102,Part-time,6-10 years,35-44,Optical Associate,79000,2025-02-02,9.4,Meets Expectations,Yes,Low
+EMP-1019,Clinical Operations,Calgary,MGR-103,Part-time,<1 year,25-34,Optical Associate,65000,2024-02-29,20.5,Meets Expectations,No,Low
+EMP-1020,Clinical Operations,Calgary,MGR-103,Full-time,<1 year,35-44,Senior Optometrist,67000,2025-05-04,6.4,Needs Improvement,No,Low
+EMP-1021,Clinical Operations,Edmonton,MGR-101,Full-time,6-10 years,25-34,Optical Associate,85000,2024-06-10,17.2,Outstanding,Yes,Low
+EMP-1022,Clinical Operations,Vancouver,MGR-101,Full-time,6-10 years,35-44,Optical Associate,79000,2025-01-17,9.9,Meets Expectations,No,Low
+EMP-1023,Clinical Operations,Vancouver,MGR-102,Full-time,3-5 years,45-54,Senior Optometrist,80000,2024-12-10,11.2,Exceeds Expectations,No,Low
+EMP-1024,Clinical Operations,Edmonton,MGR-102,Full-time,6-10 years,45-54,Clinic Coordinator,72000,2024-11-18,11.9,Meets Expectations,No,High
+EMP-1025,Clinical Operations,Calgary,MGR-101,Full-time,1-2 years,35-44,Optometrist,61000,2025-04-26,6.7,Meets Expectations,Yes,Low
+EMP-1026,Clinical Operations,Vancouver,MGR-102,Full-time,6-10 years,45-54,Clinic Coordinator,73000,2025-09-30,1.5,Needs Improvement,Yes,Low
+EMP-1027,Clinical Operations,Calgary,MGR-102,Full-time,10+ years,45-54,Senior Optometrist,82000,2025-08-10,3.2,Meets Expectations,Yes,Low
+EMP-1028,Clinical Operations,Calgary,MGR-101,Full-time,<1 year,45-54,Senior Optometrist,66000,2025-03-20,7.9,Exceeds Expectations,Yes,Low
+EMP-1029,Clinical Operations,Calgary,MGR-102,Full-time,6-10 years,45-54,Senior Optometrist,73000,2024-10-14,13.0,Meets Expectations,Yes,Low
+EMP-1030,Clinical Operations,Vancouver,MGR-103,Part-time,3-5 years,25-34,Clinic Coordinator,58000,2025-07-15,4.0,Meets Expectations,No,High
+EMP-1031,Clinical Operations,Edmonton,MGR-102,Part-time,6-10 years,35-44,Optometrist,88000,2024-02-07,21.3,Exceeds Expectations,No,Low
+EMP-1032,Clinical Operations,Calgary,MGR-102,Full-time,10+ years,45-54,Senior Optometrist,88000,2024-08-21,14.8,Meets Expectations,Yes,Medium
+EMP-1033,Clinical Operations,Calgary,MGR-103,Part-time,10+ years,25-34,Optometrist,86000,2025-04-05,7.4,Exceeds Expectations,No,Medium
+EMP-1034,Clinical Operations,Edmonton,MGR-103,Full-time,3-5 years,45-54,Senior Optometrist,68000,2023-02-04,33.3,Meets Expectations,Yes,Low
+EMP-1035,Clinical Operations,Edmonton,MGR-102,Full-time,6-10 years,55+,Optometrist,75000,2024-02-11,21.1,Meets Expectations,No,Low
+EMP-1036,Clinical Operations,Edmonton,MGR-101,Full-time,10+ years,25-34,Optometrist,80000,2025-01-29,9.5,Exceeds Expectations,Yes,High
+EMP-1037,Clinical Operations,Calgary,MGR-101,Full-time,<1 year,35-44,Optometrist,66000,2023-04-23,30.8,Meets Expectations,Yes,High
+EMP-1038,Clinical Operations,Calgary,MGR-103,Full-time,1-2 years,35-44,Clinic Coordinator,61000,2024-01-30,21.5,Outstanding,Yes,Low
+EMP-1039,Clinical Operations,Edmonton,MGR-101,Full-time,3-5 years,35-44,Optical Associate,66000,2025-03-28,7.6,Meets Expectations,No,High
+EMP-1040,Clinical Operations,Edmonton,MGR-102,Part-time,3-5 years,35-44,Optometrist,64000,2025-01-01,10.4,Needs Improvement,Yes,Medium
+EMP-1041,Clinical Operations,Edmonton,MGR-102,Full-time,6-10 years,55+,Optical Associate,73000,2023-10-11,25.2,Exceeds Expectations,No,Low
+EMP-1042,Clinical Operations,Calgary,MGR-101,Full-time,3-5 years,45-54,Optometrist,70000,2022-12-16,35.0,Exceeds Expectations,No,Low
+EMP-1043,Clinical Operations,Calgary,MGR-101,Full-time,<1 year,35-44,Clinic Coordinator,62000,2025-08-09,3.2,Meets Expectations,Yes,Low
+EMP-1044,Clinical Operations,Calgary,MGR-101,Full-time,3-5 years,25-34,Clinic Coordinator,70000,2024-08-02,15.4,Meets Expectations,Yes,Low
+EMP-1045,Clinical Operations,Edmonton,MGR-103,Full-time,3-5 years,35-44,Senior Optometrist,69000,2024-11-26,11.6,Meets Expectations,Yes,Low
+EMP-1046,Retail & Patient Experience,Calgary,MGR-202,Full-time,1-2 years,25-34,Store Supervisor,44000,2025-03-04,8.4,Meets Expectations,Yes,Low
+EMP-1047,Retail & Patient Experience,Edmonton,MGR-202,Full-time,6-10 years,35-44,Optical Sales Associate,55000,2024-08-30,14.5,Meets Expectations,Yes,Medium
+EMP-1048,Retail & Patient Experience,Winnipeg,MGR-201,Full-time,3-5 years,45-54,Retail Associate,44000,2023-10-26,24.7,Meets Expectations,Yes,High
+EMP-1049,Retail & Patient Experience,Regina,MGR-203,Full-time,10+ years,25-34,Patient Experience Lead,60000,2024-04-20,18.9,Meets Expectations,No,Medium
+EMP-1050,Retail & Patient Experience,Vancouver,MGR-201,Full-time,1-2 years,55+,Retail Associate,44000,2025-07-17,4.0,Exceeds Expectations,Yes,Low
+EMP-1051,Retail & Patient Experience,Vancouver,MGR-202,Full-time,3-5 years,45-54,Retail Associate,51000,2024-07-10,16.2,Meets Expectations,Yes,Low
+EMP-1052,Retail & Patient Experience,Regina,MGR-203,Full-time,6-10 years,45-54,Retail Associate,58000,2025-02-23,8.7,Meets Expectations,No,Medium
+EMP-1053,Retail & Patient Experience,Regina,MGR-203,Full-time,10+ years,55+,Store Supervisor,54000,2025-07-10,4.2,Outstanding,Yes,Low
+EMP-1054,Retail & Patient Experience,Calgary,MGR-201,Full-time,3-5 years,25-34,Retail Associate,55000,2025-01-15,10.0,Outstanding,Yes,Low
+EMP-1055,Retail & Patient Experience,Edmonton,MGR-203,Full-time,3-5 years,25-34,Optical Sales Associate,51000,2025-06-03,5.4,Exceeds Expectations,Yes,Low
+EMP-1056,Retail & Patient Experience,Edmonton,MGR-203,Full-time,1-2 years,Under 25,Patient Experience Lead,48000,2024-05-01,18.5,Meets Expectations,No,High
+EMP-1057,Retail & Patient Experience,Winnipeg,MGR-202,Part-time,1-2 years,45-54,Patient Experience Lead,44000,2023-02-13,33.0,Exceeds Expectations,Yes,Medium
+EMP-1058,Retail & Patient Experience,Edmonton,MGR-203,Full-time,1-2 years,35-44,Retail Associate,46000,2023-06-15,29.0,Exceeds Expectations,Yes,Low
+EMP-1059,Retail & Patient Experience,Regina,MGR-202,Full-time,1-2 years,Under 25,Store Supervisor,43000,2024-08-08,15.2,Exceeds Expectations,Yes,Low
+EMP-1060,Retail & Patient Experience,Regina,MGR-202,Full-time,1-2 years,55+,Retail Associate,42000,2025-10-16,1.0,Meets Expectations,Yes,Low
+EMP-1061,Retail & Patient Experience,Regina,MGR-201,Full-time,3-5 years,25-34,Store Supervisor,46000,2024-03-21,19.8,Meets Expectations,No,Low
+EMP-1062,Retail & Patient Experience,Vancouver,MGR-201,Part-time,1-2 years,35-44,Retail Associate,46000,2025-09-03,2.4,Meets Expectations,No,Medium
+EMP-1063,Retail & Patient Experience,Calgary,MGR-203,Part-time,3-5 years,45-54,Retail Associate,48000,2023-07-18,28.0,Needs Improvement,Yes,Low
+EMP-1064,Retail & Patient Experience,Regina,MGR-203,Full-time,<1 year,25-34,Store Supervisor,45000,2023-10-09,25.2,Meets Expectations,No,Medium
+EMP-1065,Retail & Patient Experience,Regina,MGR-202,Full-time,<1 year,25-34,Store Supervisor,42000,2024-03-06,20.3,Needs Improvement,No,Low
+EMP-1066,Retail & Patient Experience,Calgary,MGR-202,Full-time,6-10 years,25-34,Patient Experience Lead,58000,2025-03-13,8.1,Meets Expectations,No,Low
+EMP-1067,Retail & Patient Experience,Winnipeg,MGR-202,Full-time,3-5 years,25-34,Optical Sales Associate,41000,2025-06-11,5.2,Exceeds Expectations,No,Low
+EMP-1068,Retail & Patient Experience,Winnipeg,MGR-201,Full-time,6-10 years,35-44,Store Supervisor,55000,2023-04-03,31.4,Exceeds Expectations,No,Low
+EMP-1069,Retail & Patient Experience,Calgary,MGR-202,Part-time,3-5 years,55+,Store Supervisor,48000,2024-03-16,20.0,Exceeds Expectations,No,Low
+EMP-1070,Retail & Patient Experience,Regina,MGR-202,Full-time,3-5 years,25-34,Store Supervisor,51000,2024-06-27,16.6,Needs Improvement,Yes,Medium
+EMP-1071,Retail & Patient Experience,Regina,MGR-201,Full-time,1-2 years,55+,Optical Sales Associate,47000,2025-01-13,10.1,Exceeds Expectations,No,High
+EMP-1072,Retail & Patient Experience,Regina,MGR-201,Full-time,6-10 years,45-54,Store Supervisor,55000,2025-01-12,10.1,Meets Expectations,Yes,Medium
+EMP-1073,Retail & Patient Experience,Calgary,MGR-203,Part-time,3-5 years,25-34,Optical Sales Associate,52000,2023-01-20,33.8,Meets Expectations,Yes,Medium
+EMP-1074,Retail & Patient Experience,Calgary,MGR-201,Full-time,6-10 years,45-54,Patient Experience Lead,48000,2024-04-14,19.1,Meets Expectations,Yes,Low
+EMP-1075,Retail & Patient Experience,Calgary,MGR-201,Full-time,1-2 years,55+,Patient Experience Lead,50000,2025-03-23,7.8,Outstanding,No,Low
+EMP-1076,Retail & Patient Experience,Regina,MGR-201,Full-time,3-5 years,35-44,Optical Sales Associate,41000,2023-12-11,23.2,Meets Expectations,Yes,Low
+EMP-1077,Retail & Patient Experience,Winnipeg,MGR-203,Part-time,1-2 years,35-44,Store Supervisor,43000,2025-06-05,5.4,Meets Expectations,No,Medium
+EMP-1078,Retail & Patient Experience,Regina,MGR-203,Part-time,6-10 years,35-44,Retail Associate,57000,2023-04-14,31.1,Exceeds Expectations,No,Low
+EMP-1079,Retail & Patient Experience,Winnipeg,MGR-203,Full-time,6-10 years,55+,Patient Experience Lead,49000,2025-04-20,6.9,Exceeds Expectations,No,Low
+EMP-1080,Retail & Patient Experience,Vancouver,MGR-202,Full-time,3-5 years,35-44,Patient Experience Lead,43000,2025-10-06,1.3,Meets Expectations,No,High
+EMP-1081,Retail & Patient Experience,Winnipeg,MGR-202,Full-time,1-2 years,35-44,Retail Associate,45000,2023-03-22,31.8,Exceeds Expectations,No,High
+EMP-1082,Retail & Patient Experience,Calgary,MGR-202,Part-time,3-5 years,45-54,Optical Sales Associate,46000,2023-06-09,29.2,Meets Expectations,No,Low
+EMP-1083,Retail & Patient Experience,Regina,MGR-201,Full-time,<1 year,25-34,Store Supervisor,45000,2023-05-07,30.3,Meets Expectations,No,Medium
+EMP-1084,Corporate Services,Calgary,MGR-302,Full-time,3-5 years,35-44,Operations Coordinator,71000,2024-06-13,17.1,Exceeds Expectations,No,High
+EMP-1085,Corporate Services,Vancouver,MGR-301,Full-time,3-5 years,45-54,Operations Coordinator,67000,2025-04-10,7.2,Exceeds Expectations,No,High
+EMP-1086,Corporate Services,Calgary,MGR-302,Full-time,<1 year,55+,Operations Manager,63000,2022-12-25,34.7,Exceeds Expectations,Yes,Low
+EMP-1087,Corporate Services,Calgary,MGR-301,Full-time,3-5 years,25-34,Operations Manager,61000,2023-06-30,28.5,Meets Expectations,Yes,Medium
+EMP-1088,Corporate Services,Vancouver,MGR-301,Full-time,<1 year,25-34,Operations Manager,66000,2023-06-26,28.7,Meets Expectations,No,Low
+EMP-1089,Corporate Services,Calgary,MGR-301,Full-time,6-10 years,35-44,Operations Manager,81000,2025-10-02,1.4,Meets Expectations,No,Medium
+EMP-1090,Corporate Services,Vancouver,MGR-302,Full-time,3-5 years,35-44,Business Analyst,69000,2023-11-21,23.8,Meets Expectations,No,Medium
+EMP-1091,Corporate Services,Vancouver,MGR-301,Full-time,1-2 years,45-54,Operations Manager,64000,2025-03-22,7.8,Meets Expectations,No,Medium
+EMP-1092,Corporate Services,Calgary,MGR-301,Full-time,3-5 years,45-54,Executive Assistant,71000,2025-05-19,5.9,Meets Expectations,Yes,Low
+EMP-1093,Corporate Services,Calgary,MGR-301,Part-time,<1 year,45-54,Business Analyst,55000,2025-01-06,10.3,Meets Expectations,No,Medium
+EMP-1094,Corporate Services,Calgary,MGR-301,Full-time,10+ years,Under 25,Executive Assistant,91000,2025-08-16,3.0,Meets Expectations,No,Low
+EMP-1095,Corporate Services,Calgary,MGR-301,Full-time,6-10 years,45-54,Executive Assistant,79000,2024-08-08,15.2,Meets Expectations,No,Low
+EMP-1096,Corporate Services,Calgary,MGR-302,Full-time,3-5 years,35-44,Business Analyst,67000,2023-08-08,27.3,Meets Expectations,Yes,High
+EMP-1097,Corporate Services,Calgary,MGR-301,Full-time,1-2 years,55+,Operations Coordinator,75000,2025-05-29,5.6,Exceeds Expectations,Yes,Low
+EMP-1098,Corporate Services,Vancouver,MGR-301,Full-time,3-5 years,Under 25,Business Analyst,71000,2025-10-10,1.2,Meets Expectations,Yes,Medium
+EMP-1099,Corporate Services,Vancouver,MGR-301,Part-time,6-10 years,25-34,Operations Coordinator,82000,2025-02-14,9.0,Needs Improvement,No,High
+EMP-1100,Corporate Services,Vancouver,MGR-302,Full-time,6-10 years,35-44,Business Analyst,74000,2025-01-01,10.4,Meets Expectations,Yes,Low
+EMP-1101,Corporate Services,Calgary,MGR-301,Full-time,3-5 years,25-34,Executive Assistant,73000,2024-12-15,11.0,Outstanding,Yes,Low
+EMP-1102,Corporate Services,Vancouver,MGR-301,Full-time,3-5 years,25-34,Operations Coordinator,66000,2024-12-29,10.5,Exceeds Expectations,No,Low
+EMP-1103,Corporate Services,Calgary,MGR-302,Part-time,6-10 years,45-54,Business Analyst,77000,2025-06-30,4.5,Meets Expectations,Yes,High
+EMP-1104,Corporate Services,Calgary,MGR-301,Full-time,3-5 years,35-44,Operations Manager,69000,2024-12-16,11.0,Meets Expectations,Yes,Low
+EMP-1105,Corporate Services,Calgary,MGR-301,Full-time,10+ years,45-54,Operations Coordinator,81000,2024-03-27,19.6,Exceeds Expectations,No,Low
+EMP-1106,Finance,Calgary,MGR-401,Full-time,6-10 years,35-44,Financial Analyst,73000,2023-04-12,31.1,Meets Expectations,No,Low
+EMP-1107,Finance,Calgary,MGR-401,Full-time,3-5 years,35-44,Financial Analyst,81000,2023-10-10,25.2,Exceeds Expectations,No,Medium
+EMP-1108,Finance,Calgary,MGR-401,Full-time,1-2 years,25-34,Finance Manager,78000,2025-05-14,6.1,Outstanding,No,Low
+EMP-1109,Finance,Calgary,MGR-401,Full-time,3-5 years,55+,Finance Manager,77000,2025-09-26,1.6,Needs Improvement,Yes,Low
+EMP-1110,Finance,Calgary,MGR-401,Full-time,10+ years,25-34,Financial Analyst,85000,2023-01-19,33.9,Outstanding,No,Medium
+EMP-1111,Finance,Calgary,MGR-401,Part-time,6-10 years,35-44,Finance Manager,79000,2025-07-19,3.9,Meets Expectations,No,Medium
+EMP-1112,Finance,Calgary,MGR-401,Full-time,6-10 years,45-54,Finance Manager,85000,2023-09-30,25.5,Meets Expectations,Yes,Low
+EMP-1113,Finance,Calgary,MGR-401,Full-time,<1 year,55+,Finance Manager,67000,2023-05-31,29.5,Outstanding,No,Low
+EMP-1114,Finance,Calgary,MGR-401,Full-time,3-5 years,25-34,Senior Accountant,73000,2024-06-06,17.3,Meets Expectations,No,Medium
+EMP-1115,Finance,Calgary,MGR-401,Full-time,3-5 years,45-54,Finance Manager,75000,2024-11-14,12.0,Meets Expectations,No,Low
+EMP-1116,Finance,Calgary,MGR-401,Full-time,<1 year,35-44,Senior Accountant,71000,2023-08-03,27.4,Meets Expectations,No,Medium
+EMP-1117,Finance,Calgary,MGR-401,Full-time,<1 year,35-44,Financial Analyst,77000,2024-09-13,14.1,Meets Expectations,Yes,Low
+EMP-1118,Finance,Calgary,MGR-401,Part-time,<1 year,25-34,Accountant,67000,2024-09-28,13.6,Outstanding,No,Low
+EMP-1119,Finance,Calgary,MGR-401,Full-time,<1 year,45-54,Finance Manager,73000,2025-07-30,3.5,Exceeds Expectations,Yes,Low
+EMP-1120,People & Culture,Calgary,MGR-501,Full-time,3-5 years,25-34,Talent Acquisition Specialist,72000,2025-02-25,8.6,Meets Expectations,No,Low
+EMP-1121,People & Culture,Calgary,MGR-501,Full-time,1-2 years,Under 25,HRIS Analyst,71000,2024-10-10,13.2,Meets Expectations,No,Medium
+EMP-1122,People & Culture,Calgary,MGR-501,Part-time,3-5 years,25-34,HR Business Partner,62000,2025-05-17,6.0,Exceeds Expectations,Yes,Low
+EMP-1123,People & Culture,Calgary,MGR-501,Full-time,3-5 years,Under 25,HR Business Partner,69000,2025-01-11,10.1,Meets Expectations,No,Low
+EMP-1124,People & Culture,Calgary,MGR-501,Full-time,10+ years,Under 25,HR Coordinator,90000,2025-03-20,7.9,Meets Expectations,No,Low
+EMP-1125,People & Culture,Calgary,MGR-501,Full-time,10+ years,35-44,Talent Acquisition Specialist,87000,2024-11-17,11.9,Meets Expectations,No,Low
+EMP-1126,People & Culture,Calgary,MGR-501,Full-time,10+ years,Under 25,HR Coordinator,89000,2024-04-03,19.4,Meets Expectations,No,Low
+EMP-1127,People & Culture,Calgary,MGR-501,Full-time,3-5 years,25-34,Talent Acquisition Specialist,83000,2024-11-15,12.0,Meets Expectations,No,Medium
+EMP-1128,People & Culture,Calgary,MGR-501,Full-time,1-2 years,45-54,HR Business Partner,74000,2025-05-01,6.5,Outstanding,No,Low
+EMP-1129,People & Culture,Calgary,MGR-501,Part-time,6-10 years,45-54,HR Coordinator,78000,2025-01-12,10.1,Exceeds Expectations,Yes,Medium
+EMP-1130,People & Culture,Calgary,MGR-501,Full-time,3-5 years,35-44,HR Coordinator,71000,2025-08-27,2.6,Meets Expectations,No,Low
+EMP-1131,IT & Digital,Calgary,MGR-602,Full-time,<1 year,35-44,IT Support Specialist,70000,2025-09-18,1.9,Meets Expectations,Yes,Low
+EMP-1132,IT & Digital,Calgary,MGR-602,Full-time,3-5 years,Under 25,Systems Analyst,91000,2025-07-19,3.9,Exceeds Expectations,Yes,Low
+EMP-1133,IT & Digital,Vancouver,MGR-601,Part-time,10+ years,55+,Software Developer,103000,2024-12-22,10.8,Meets Expectations,No,Low
+EMP-1134,IT & Digital,Vancouver,MGR-601,Full-time,1-2 years,35-44,Software Developer,90000,2025-05-22,5.8,Needs Improvement,No,Low
+EMP-1135,IT & Digital,Vancouver,MGR-602,Part-time,3-5 years,35-44,IT Support Specialist,79000,2025-03-13,8.1,Outstanding,No,High
+EMP-1136,IT & Digital,Calgary,MGR-602,Part-time,<1 year,45-54,IT Support Specialist,76000,2025-04-16,7.0,Outstanding,Yes,Low
+EMP-1137,IT & Digital,Calgary,MGR-601,Full-time,1-2 years,35-44,Systems Analyst,70000,2024-06-27,16.6,Exceeds Expectations,Yes,Low
+EMP-1138,IT & Digital,Calgary,MGR-602,Full-time,3-5 years,25-34,Software Developer,81000,2025-05-23,5.8,Exceeds Expectations,Yes,Low
+EMP-1139,IT & Digital,Vancouver,MGR-601,Full-time,6-10 years,Under 25,Software Developer,83000,2023-12-03,23.4,Exceeds Expectations,Yes,Medium
+EMP-1140,IT & Digital,Calgary,MGR-602,Full-time,3-5 years,25-34,Systems Analyst,74000,2025-08-10,3.2,Outstanding,Yes,Medium
+EMP-1141,IT & Digital,Vancouver,MGR-602,Full-time,1-2 years,25-34,IT Support Specialist,65000,2025-01-13,10.1,Exceeds Expectations,Yes,Low
+EMP-1142,IT & Digital,Calgary,MGR-601,Part-time,<1 year,25-34,IT Support Specialist,72000,2025-05-18,5.9,Exceeds Expectations,No,High
+EMP-1143,IT & Digital,Vancouver,MGR-601,Full-time,3-5 years,25-34,Digital Product Manager,97000,2024-07-22,15.8,Meets Expectations,No,High
+EMP-1144,IT & Digital,Calgary,MGR-601,Full-time,<1 year,Under 25,IT Support Specialist,72000,2025-02-26,8.6,Exceeds Expectations,No,Low
+EMP-1145,IT & Digital,Vancouver,MGR-601,Full-time,1-2 years,35-44,Systems Analyst,76000,2024-05-08,18.3,Exceeds Expectations,No,Medium
+EMP-1146,IT & Digital,Vancouver,MGR-602,Full-time,6-10 years,45-54,Systems Analyst,87000,2023-12-19,22.9,Exceeds Expectations,No,Low
+EMP-1147,IT & Digital,Calgary,MGR-602,Full-time,6-10 years,25-34,Software Developer,95000,2024-09-16,14.0,Outstanding,Yes,Medium
+EMP-1148,IT & Digital,Calgary,MGR-602,Full-time,3-5 years,45-54,Digital Product Manager,86000,2025-04-01,7.5,Meets Expectations,No,Low
+EMP-1149,Supply Chain,Calgary,MGR-701,Part-time,<1 year,35-44,Logistics Analyst,60000,2024-01-19,21.9,Exceeds Expectations,No,Low
+EMP-1150,Supply Chain,Edmonton,MGR-701,Part-time,3-5 years,45-54,Logistics Analyst,57000,2025-04-10,7.2,Meets Expectations,No,Low
+EMP-1151,Supply Chain,Calgary,MGR-701,Full-time,3-5 years,Under 25,Supply Chain Associate,66000,2025-04-11,7.2,Outstanding,No,Low
+EMP-1152,Supply Chain,Calgary,MGR-701,Full-time,1-2 years,45-54,Inventory Coordinator,60000,2025-06-30,4.5,Needs Improvement,Yes,Low
+EMP-1153,Supply Chain,Edmonton,MGR-701,Full-time,6-10 years,45-54,Inventory Coordinator,71000,2023-08-02,27.5,Meets Expectations,No,Medium
+EMP-1154,Supply Chain,Edmonton,MGR-701,Full-time,3-5 years,35-44,Inventory Coordinator,56000,2023-01-14,34.0,Meets Expectations,No,Low
+EMP-1155,Supply Chain,Calgary,MGR-701,Full-time,10+ years,25-34,Inventory Coordinator,74000,2024-08-17,14.9,Needs Improvement,No,Medium
+EMP-1156,Supply Chain,Edmonton,MGR-701,Full-time,3-5 years,35-44,Supply Chain Associate,61000,2025-07-19,3.9,Needs Improvement,No,Low
+EMP-1157,Supply Chain,Calgary,MGR-701,Full-time,10+ years,Under 25,Procurement Specialist,75000,2023-03-17,32.0,Meets Expectations,No,Low
+EMP-1158,Supply Chain,Edmonton,MGR-701,Full-time,1-2 years,25-34,Supply Chain Associate,52000,2025-01-23,9.7,Meets Expectations,No,High
+EMP-1159,Supply Chain,Edmonton,MGR-701,Part-time,10+ years,35-44,Procurement Specialist,72000,2024-04-23,18.8,Outstanding,Yes,High
+EMP-1160,Supply Chain,Edmonton,MGR-701,Full-time,6-10 years,Under 25,Logistics Analyst,63000,2024-10-12,13.1,Meets Expectations,No,Low

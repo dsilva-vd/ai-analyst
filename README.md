@@ -11,6 +11,132 @@ An AI product analyst built on Claude Code. You ask a business question, it runs
 
 ---
 
+# HR Engagement Analyst — Demo Branch
+
+> This branch (`hr-engagement-analyst`) contains a worked example applying the AI Analyst pipeline to an employee engagement survey use case. It is intended as a product discovery prototype, not a production implementation.
+
+---
+
+## The Problem This Demo Addresses
+
+Organizations run engagement surveys to give continuous voice to their people — to surface problems early and address them quickly. The model only works if the feedback loop is short.
+
+In most organizations it isn't. After a survey closes, an HR analyst typically spends 2–3 days exporting data, joining it to workforce records in separate systems, slicing by department and tenure, and building a presentation. By the time findings reach the managers who need to act, the moment has passed.
+
+This demo asks: what happens if you compress that process to minutes — and cross-reference survey data against workforce data that normally lives in a separate HCM system?
+
+The answer changes what you find, and changes what managers can do about it.
+
+---
+
+## What's in `/demo`
+
+```
+demo/
+├── engagement_survey_2025.csv      # Synthesized GPTW Trust Index survey responses
+│                                   # 160 employees, 138 completers, 5 dimensions
+│                                   # (Credibility, Respect, Fairness, Pride, Camaraderie)
+│                                   # 5-point scale: Almost Always Untrue → Almost Always True
+│
+├── workforce_data_2025.csv         # Synthesized workforce records joined on employee_id
+│                                   # Compensation, tenure, last raise date,
+│                                   # performance rating, career conversation flag,
+│                                   # voluntary turnover risk flag
+│
+└── deck_hr-2025_2026-06-12.pdf     # Full pipeline output — 19-slide analysis deck
+                                    # with speaker notes, charts, and appendices
+```
+
+**Note:** Both datasets are synthesized. No real employee data was used.
+
+---
+
+## The Question Asked
+
+```
+What's driving low Fairness scores, and which employee segments
+are most at risk of voluntary turnover as a result?
+```
+
+Pipeline classification: **L4 — Deep Investigation**
+Runtime: **3 minutes 31 seconds**
+Confidence grade: **B** (7/7 validation checks passed, n=20 high-risk is modest)
+
+---
+
+## Key Finding
+
+The pipeline identified that **FAIR_1** ("Management makes its expectations clear") and **FAIR_5** ("Promotions go to those who best deserve them") showed the widest gap between high-risk and low-risk employees.
+
+High-risk employees don't feel underpaid — they feel stuck. They can't see a path forward.
+
+**Correct actions surfaced:**
+1. Career conversation sprint — target Retail & Patient Experience and IT & Digital, 3–5 year tenure band first
+2. Publish promotion criteria — make advancement paths visible for high performers
+3. Monitor Finance — lowest Fairness score (2.83) with 0% high-risk today, but a lagging indicator to watch
+
+**A career conversation in the last 6 months nearly halved the high-risk turnover rate: 17.9% → 10.0%**
+
+---
+
+## What This Reveals About Native HCM Data Integration
+
+The pipeline initially produced the wrong narrative.
+
+Without the question definitions in the dataset, it inferred FAIR_1 as "pay equity" and FAIR_5 as "discrimination/belonging" — standard GPTW assumptions. The recommended actions were a compensation audit and salary benchmarking.
+
+Once corrected with the actual question labels, all three priority actions changed.
+
+| Before (incorrect metadata) | After (correct metadata) |
+|---|---|
+| Compensation audit | Career conversation blitz |
+| Pay equity review | Promotion process transparency |
+| Salary benchmarking | Manager coaching on expectation-setting |
+
+**This is the metadata gap.** A bolt-on analytics tool working from a CSV export loses question definitions, dimension mappings, and scale context. In a native HCM platform, that metadata lives in the same schema as the responses — the analysis is right the first time.
+
+The deeper finding: cross-referencing survey signal against workforce data (tenure, compensation, turnover risk, career conversation history) surfaced insights a survey-only analysis cannot reach. That cross-referencing is only possible without integration friction when all the data lives in one place.
+
+---
+
+## How to Run It Yourself
+
+```bash
+# 1. Clone this branch
+git clone -b hr-engagement-analyst https://github.com/dsilva-vd/ai-analyst.git
+cd ai-analyst
+
+# 2. Install dependencies
+pip install -e ".[dev]"
+
+# 3. Start Claude Code
+claude
+
+# 4. Connect both demo datasets
+/connect-data
+# Point to demo/engagement_survey_2025.csv and demo/workforce_data_2025.csv
+# Tell the system: employee_id is the join key between both tables
+
+# 5. Teach it the question definitions (paste into session)
+# FAIR_1 = "Management makes its expectations clear"
+# FAIR_2 = "People here are paid fairly for the work they do"
+# FAIR_3 = "I believe management would lay people off only as a last resort"
+# FAIR_4 = "Everyone has an opportunity to get special recognition"
+# FAIR_5 = "Promotions go to those who best deserve them"
+# Save to knowledge base with /log-correction
+
+# 6. Run the pipeline
+/run-pipeline question="What's driving low Fairness scores and which employees are most at risk of voluntary turnover as a result?"
+```
+
+Requires Claude Code with a Claude Pro subscription. See the main README for full setup instructions.
+
+---
+
+*This demo was created as a product discovery prototype to explore AI-assisted engagement analysis. The synthesized data, pipeline configuration, and findings are illustrative of what becomes possible when survey data is analyzed in context with workforce data — rather than in isolation from a CSV export.*
+
+---
+
 ## Before You Start
 
 This is a tool for analysts, not a replacement for them. It handles about 80% of what a human analyst does. The 80% that takes all the time. But it only works if you're the expert.
