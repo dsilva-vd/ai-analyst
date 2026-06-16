@@ -43,8 +43,18 @@ demo/
 │                                   # performance rating, career conversation flag,
 │                                   # voluntary turnover risk flag
 │
-└── deck_hr-2025_2026-06-12.pdf     # Full pipeline output — 19-slide analysis deck
-                                    # with speaker notes, charts, and appendices
+├── deck_hr-2025_2026-06-12.pdf     # Full pipeline output — 19-slide analysis deck
+│                                   # with speaker notes, charts, and appendices
+│
+└── product-discovery/
+    ├── OST-engagement-manager.md   # Opportunity Solution Tree — manager action on engagement
+    │                               # feedback. 12 opportunity nodes across interpretation,
+    │                               # action selection, and tracking. Documents scope decisions,
+    │                               # persona rationale, and connection to this prototype.
+    │
+    └── OST-review-notes.md         # Subagent pressure-test review of the opportunity layer.
+                                    # UX designer and solution architect perspectives,
+                                    # operating independently before solutions were considered.
 ```
 
 **Note:** Both datasets are synthesized. No real employee data was used.
@@ -97,6 +107,25 @@ Once corrected with the actual question labels, all three priority actions chang
 
 The deeper finding: cross-referencing survey signal against workforce data (tenure, compensation, turnover risk, career conversation history) surfaced insights a survey-only analysis cannot reach. That cross-referencing is only possible without integration friction when all the data lives in one place.
 
+## Product Discovery: Opportunity Solution Tree
+
+This prototype was built to explore one node on a broader opportunity tree, not to validate a complete product vision.
+
+Before prototyping, I mapped the manager engagement journey using Teresa Torres' continuous discovery framework — starting from a defined outcome and working backward through unmet needs before touching solutions.
+
+**Outcome:** Managers consistently take action after receiving engagement feedback
+
+The full opportunity tree is documented in [`OST-engagement-manager.md`](/demo/product-discovery/OST-engagement-manager.md).
+
+This demo addresses two specific nodes:
+
+- **Node 8 — Managers can't identify whether low scores are isolated or systemic, or what people-data factors correlate with them.** The pipeline cross-references survey signal against tenure, compensation, career conversation history, and turnover risk to surface what a score-only view cannot reach.
+
+- **Node 10 — Managers don't know how to translate a survey theme into a concrete, measurable action goal.** The pipeline output is not a dashboard — it is a prioritized set of specific actions tied to named employee segments, ready to hand to a manager.
+
+The metadata gap finding — where incorrect question definitions produced entirely wrong recommended actions — is evidence for a third node: **Node 8's dependency on native HCM metadata.** A bolt-on analytics tool working from a CSV export loses the schema context that makes the correlation meaningful. A native platform doesn't.
+
+The opportunity tree was pressure-tested with a UX designer and solution architect subagent review before solutions were considered. The full review is in [`OST-review-notes.md`](/demo/product-discovery/OST-review-notes.md).
 ---
 
 ## How to Run It Yourself
